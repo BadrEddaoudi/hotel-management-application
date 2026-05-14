@@ -1,0 +1,30 @@
+# ── Secrets ──────────────────────────────────────────────────
+.env
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Éditeurs ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Docker volumes locaux ────────────────────────────────────
+dbdata/
+
+# ── Assets lourds (optionnel — décommentez si vous hébergez
+#    les images ailleurs, ex. Cloudinary, S3, etc.)
+# app/assets/*.jpeg
+# app/assets/*.jpg
+# app/assets/*.png

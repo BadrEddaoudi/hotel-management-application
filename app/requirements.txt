@@ -1,0 +1,7 @@
+streamlit
+sqlalchemy
+pandas
+matplotlib
+mysql-connector-python
+pymysql
+cryptography
